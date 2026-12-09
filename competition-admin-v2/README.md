@@ -13,8 +13,8 @@ npm run build                                         # tsc -b && vite build →
 
 ## Deploy (Railway)
 
-Service root: `competition-admin-v2`. `railway.toml` builds with nixpacks and serves `dist/` with `serve`.
-Set at build time:
+Service root: `competition-admin-v2`. The `Dockerfile` builds with Node 22 and serves `dist/` with Caddy
+(`Caddyfile`: a file that is there is sent as it is, any other address gets `index.html`). Set at build time:
 
 - `VITE_API_URL` — public URL of the API service, no trailing slash (e.g. `https://competition-api-v2.up.railway.app`).
 
